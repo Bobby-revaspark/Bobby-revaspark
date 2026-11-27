@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="150" viewBox="0 0 920 150" font-family="monospace" role="img" aria-labelledby="title">
+  <title id="title">30% less deployment time and 40% more organic traffic</title>
+  <defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#70f5a3"/></pattern></defs>
+  <rect width="920" height="150" fill="#0c1412"/>
+  <path d="M815 0H920V150H815Z" fill="url(#dots)" opacity=".13"/>
+  <path d="M0 0H920" stroke="#70f5a3" stroke-width="3"/>
+  <text x="35" y="81" fill="#70f5a3" font-size="62" font-weight="800">30%</text><text x="37" y="119" fill="#dbf5e7" font-size="27" font-weight="700">Less deployment time</text><path d="M460 25v101" stroke="#dbf5e7" opacity=".35"/><text x="492" y="81" fill="#70f5a3" font-size="62" font-weight="800">40%</text><text x="494" y="119" fill="#dbf5e7" font-size="27" font-weight="700">More organic traffic</text>
+  <rect x=".5" y=".5" width="919" height="149" fill="none" stroke="#294737"/>
+</svg>
