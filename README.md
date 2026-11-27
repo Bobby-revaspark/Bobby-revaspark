@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Bobby Bhasneiya — Full Stack Software Developer / Cloud & DevOps Specialist. AWS, cloud infrastructure and DevOps. Green halftone portrait of Bobby on the right." />
+<img src="./assets/hero.svg" width="100%" alt="Bhumit Bhasneiya — Full Stack Software Developer / Cloud & DevOps Specialist. AWS, cloud infrastructure and DevOps. Green halftone portrait of Bhumit on the right." />
 
 ## About me
 

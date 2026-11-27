@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="322" viewBox="0 0 920 322" font-family="monospace" role="img" aria-labelledby="title desc">
-  <title id="title">Bobby Bhasneiya</title>
-  <desc id="desc">Full Stack Software Developer and Cloud &amp; DevOps Specialist. AWS, Pulumi, Docker, CI/CD. Green halftone portrait of Bobby on the right.</desc>
+  <title id="title">Bhumit Bhasneiya</title>
+  <desc id="desc">Full Stack Software Developer and Cloud &amp; DevOps Specialist. AWS, Pulumi, Docker, CI/CD. Green halftone portrait of Bhumit on the right.</desc>
   <defs>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
       <path d="M16 0H0V16" fill="none" stroke="#254536"/>
@@ -12,9 +12,9 @@
   <circle cx="25" cy="25" r="5" fill="#fb8c80"/>
   <circle cx="43" cy="25" r="5" fill="#f1c468"/>
   <circle cx="61" cy="25" r="5" fill="#70f5a3"/>
-  <text x="83" y="31" fill="#a9beb3" font-size="16">bobby@github:~</text>
+  <text x="83" y="31" fill="#a9beb3" font-size="16">bhumit@github:~</text>
   <text x="34" y="101" fill="#70f5a3" font-size="18">$ whoami</text>
-  <text x="32" y="154" fill="#e5faee" font-size="44" font-weight="700">Bobby Bhasneiya</text>
+  <text x="32" y="154" fill="#e5faee" font-size="44" font-weight="700">Bhumit Bhasneiya</text>
   <g fill="#c4dbce" font-size="22">
     <text x="34" y="199">Full Stack Software Developer</text>
     <text x="34" y="232">Cloud &amp; DevOps Specialist</text>
