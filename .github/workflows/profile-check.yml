@@ -1,0 +1,70 @@
+name: Daily profile check
+
+'on':
+  schedule:
+    - cron: '43 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-check.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-check
+  cancel-in-progress: false
+
+jobs:
+  check-profile:
+    if: github.repository == 'Bobby-revaspark/Bobby-revaspark' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check README assets and update report
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+          from zoneinfo import ZoneInfo
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          assets = sorted(set(re.findall(r'src="\./(assets/[^"]+)"', readme)))
+          if not assets:
+              raise SystemExit("README has no local image references")
+
+          for name in assets:
+              path = Path(name)
+              if not path.is_file():
+                  raise SystemExit(f"Missing README asset: {name}")
+              if path.suffix == ".svg":
+                  ET.parse(path)
+
+          today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+          Path(".github/profile-check.md").write_text(
+              "# Automated profile check\n\n"
+              f"- Last successful check (IST): {today}\n"
+              f"- README image references checked: {len(assets)}\n"
+              "- Results: all referenced files exist and SVGs parse.\n",
+              encoding="utf-8",
+          )
+          PY
+      - name: Commit updated report
+        env:
+          PROFILE_OWNER_ID: ${{ github.repository_owner_id }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: |
+          git add .github/profile-check.md
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --author="Bhumit Bhasneiya <${PROFILE_OWNER_ID}+${PROFILE_OWNER}@users.noreply.github.com>" -m "Record automated profile check"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
