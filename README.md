@@ -41,6 +41,4 @@ I’m a **Full-Stack Developer and Cloud & DevOps Specialist at Micro Technologi
 
 <img src="./assets/stack.svg" width="100%" alt="Technical stack — AWS including ECS, EKS, EC2, Lambda, ECR, S3, CloudFront, Route 53, API Gateway, CloudWatch, IAM, Amplify and AWS Health. Pulumi, Docker, Git, GitHub, Google Cloud Build and Railway. React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Node.js, Express.js, Payload CMS, WordPress, REST and GraphQL. PostgreSQL, MySQL, Oracle, MongoDB, Redis, RDS and ElastiCache." />
 
-<img src="./assets/github.svg" width="100%" alt="GitHub activity — public repositories and followers." />
-
 <a href="mailto:rajbobby594@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let’s work together — email rajbobby594@gmail.com" /></a>
