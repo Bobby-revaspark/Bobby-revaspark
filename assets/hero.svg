@@ -13,13 +13,13 @@
   <circle cx="43" cy="25" r="5" fill="#f1c468"/>
   <circle cx="61" cy="25" r="5" fill="#70f5a3"/>
   <text x="83" y="31" fill="#a9beb3" font-size="16">bobby@github:~</text>
-  <text x="34" y="95" fill="#70f5a3" font-size="22">$ whoami</text>
-  <text x="32" y="160" fill="#e5faee" font-size="56" font-weight="700">Bobby Bhasneiya</text>
-  <g fill="#c4dbce" font-size="26">
-    <text x="34" y="209">Full Stack Software Developer</text>
-    <text x="34" y="244">Cloud &amp; DevOps Specialist</text>
+  <text x="34" y="101" fill="#70f5a3" font-size="18">$ whoami</text>
+  <text x="32" y="154" fill="#e5faee" font-size="44" font-weight="700">Bobby Bhasneiya</text>
+  <g fill="#c4dbce" font-size="22">
+    <text x="34" y="199">Full Stack Software Developer</text>
+    <text x="34" y="232">Cloud &amp; DevOps Specialist</text>
   </g>
-  <text x="34" y="292" fill="#70f5a3" font-size="21">AWS / Pulumi / Docker / CI/CD</text>
+  <text x="34" y="279" fill="#70f5a3" font-size="18">AWS / Pulumi / Docker / CI/CD</text>
   <g aria-hidden="true">
     <rect x="620" y="51" width="292" height="269" fill="url(#grid)"/>
     <path d="M620 66V305" stroke="#294737"/>
