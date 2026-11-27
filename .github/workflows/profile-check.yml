@@ -1,8 +1,8 @@
-name: Daily profile check
+name: Scheduled profile check
 
 'on':
   schedule:
-    - cron: '43 3 * * *'
+    - cron: '43 3,11,19 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -46,10 +46,11 @@ jobs:
               if path.suffix == ".svg":
                   ET.parse(path)
 
-          today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+          now = datetime.now(ZoneInfo("Asia/Kolkata"))
+          slot = (now.hour // 8) * 8
           Path(".github/profile-check.md").write_text(
               "# Automated profile check\n\n"
-              f"- Last successful check (IST): {today}\n"
+              f"- Last successful check window (IST): {now.date()}, {slot:02}:00–{slot + 7:02}:59\n"
               f"- README image references checked: {len(assets)}\n"
               "- Results: all referenced files exist and SVGs parse.\n",
               encoding="utf-8",
